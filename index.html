@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./CSS/style.css">
+    <title>Bloco de tarefas</title>
+</head>
+<body>
+     <main>
+        <h1>Bloco de tarefas</h1>
+        <article>
+
+            <div id="containerNotas">
+                <h2>Notas adicionadas</h2>
+
+                <div id="n1">
+                    <h2>Adicione uma nota! </h2>
+
+                    <div id="res1" class="notas">
+                     
+                    </div>
+
+                </div>
+            </div>
+            <button id="botao2" onclick="apagar()">Apagar nota</button>
+            <button id="but" onclick="mostrar()">Adicionar nota</button>
+
+            <div id="containerEscondido">
+
+                <input id="nota" type="text" placeholder="Adicionar uma nota?">
+                <button id="but" onclick="Add()">Adicionar</button>
+
+                <div id="resEscondido"></div>
+            </div>
+        </article>
+
+     </main>
+    <script src="https://kit.fontawesome.com/bebdd48ff9.js" crossorigin="anonymous"></script>
+    <script src="./JavaScript/script.js"></script>
+</body>
+</html>
